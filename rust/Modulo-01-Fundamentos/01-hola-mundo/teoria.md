@@ -42,11 +42,14 @@ Juega con el programa un rato, cambia el texto que se imprime, escribe otro `pri
 
 ```Rust
 fn main {
+    // OJO: Todo lo marcado en verde no se ejecuta
+    /*
+        Estos son comentarios, nos permiten hacer notas
+        en nuestros programas sin modificar sintaxis
+    */
     println!("Hola mundo");
     println!("Quiero cafe");
 }
 ```
 
 Si este da error asegurate de escribir bien *"println!"* y que esta cumpla los puntos que marcamos arriba. Una vez te sientas cómodo, puedes pasar al archivo `reto.md`
-
-> Tranquilo: el resto de la teoria en este modulo sera significativamente más corta ^^
